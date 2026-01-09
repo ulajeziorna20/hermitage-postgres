@@ -1,0 +1,14 @@
+{% extends "admin/change_list.html" %}
+
+{% block object-tools %}
+  <div class="object-tools">
+    <ul>
+      <li>
+        <a href="{% url 'admin:sklep_produkt_import_csv' %}">
+          Importuj z CSV (WooCommerce)
+        </a>
+      </li>
+    </ul>
+  </div>
+  {{ block.super }}
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+  <h1>{{ title }}</h1>
+
+  <form method="post" enctype="multipart/form-data" novalidate>
+    {% csrf_token %}
+    <p>Wybierz plik CSV wyeksportowany z WooCommerce.</p>
+    {{ form.as_p }}
+    <input type="submit" value="Importuj" class="default">
+  </form>
+{% endblock %}
